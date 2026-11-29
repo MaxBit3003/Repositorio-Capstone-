@@ -28,3 +28,4 @@ Esta semana se consolidó la capa de visualización y difusión digital del proy
 * Ensayar Pitch en donde Maximiliano Ancán y María González deben prepararse para la Feria Capstone del Jueves 3 de Diciembre.
 * Imprimir el Poster.
 * Preparar Informe Final para el Lunes 7 de Diciembre.
+* Preparar Pitch para la comisión del Jueves 10 de Diciembre
