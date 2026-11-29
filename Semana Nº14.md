@@ -26,4 +26,5 @@ Esta semana se consolidó la capa de visualización y difusión digital del proy
 * Calibrar la celda de carga con volúmenes conocidos de agua y validar la correspondencia entre el embudo graduado, la lectura en pantalla LCD y los umbrales del semáforo.
 * Lograr la validación del prototipo por terceras personas para su aprobación.
 * Ensayar Pitch en donde Maximiliano Ancán y María González deben prepararse para la Feria Capstone del Jueves 3 de Diciembre.
-* Imprimir el Poster. 
+* Imprimir el Poster.
+* Preparar Informe Final para el Lunes 7 de Diciembre.
