@@ -22,5 +22,8 @@ Esta semana se consolidó la capa de visualización y difusión digital del proy
 * **Referencia visual IA**: Maqueta conceptual de integración física del nodo pluviométrico (adjunta en carpeta de evidencias / assets del repositorio).
 
 ### Próximos pasos
-* Ejecutar la impresión 3D definitiva de las piezas validadas (PETG/ASA) y realizar el montaje físico real siguiendo la disposición definida en el diseño.
+* Ir a recoger las impresiones 3D de las piezas validadas (PETG/ASA) y realizar el montaje físico real siguiendo la disposición definida en el diseño el día Lunes 30 de Noviembre a las 8 AM.
 * Calibrar la celda de carga con volúmenes conocidos de agua y validar la correspondencia entre el embudo graduado, la lectura en pantalla LCD y los umbrales del semáforo.
+* Lograr la validación del prototipo por terceras personas para su aprobación.
+* Ensayar Pitch en donde Maximiliano Ancán y María González deben prepararse para la Feria Capstone del Jueves 3 de Diciembre.
+* Imprimir el Poster. 
