@@ -19,7 +19,7 @@ Esta semana se consolidó la capa de visualización y difusión digital del proy
 
 ### Recursos y enlaces de la semana
 * **Sitio web en producción**: [HydroTech Monitoreo (Netlify)](https://hydrotech-monitoreo.netlify.app/)
-* **Referencia visual IA**: Maqueta conceptual de integración física del nodo pluviométrico ![Prototipo con IA](imagenes/S14/Prototipo.IA.jpeg).
+* **Referencia visual IA**: Maqueta conceptual de integración física del nodo pluviométrico ![Prototipo HydroTech IA](imagenes/S14/Prototipo.IA.jpeg).
 
 ### Próximos pasos
 * Ir a recoger las impresiones 3D de las piezas validadas (PETG/ASA) y realizar el montaje físico real siguiendo la disposición definida en el diseño el día Lunes 30 de Noviembre a las 8 AM.
