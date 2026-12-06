@@ -13,6 +13,7 @@ Durante esta semana se concretó la fabricación física, integración electrome
 
 ![Ajuste de tornillo M20 y piezas 3D](imagenes/S15/Tuerca+Estaca.jpg)
 ![Prototipo ensamblado con visor](imagenes/S15/Prototipo_con_ventana.jpeg)
+![Nivel de burbuja](imagenes/S15/Nivel_de_burbuja.jpg)
 
 ---
 
