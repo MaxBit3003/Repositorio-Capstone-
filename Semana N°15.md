@@ -13,7 +13,7 @@ Durante esta semana se concretó la fabricación física, integración electrome
 * **Configuración de apoyo según escenario**: Se definieron las **estacas en cruz** para anclaje en terreno (tierra) y se acoplaron los **platos niveladores planos** (junto con nivel de burbuja) para asegurar estabilidad y horizontalidad sobre mesa durante las pruebas de validación y la feria[cite: 30, 36, 37, 39].
 
 ![Ajuste de tornillo M20 y piezas 3D](./assets/Tuerca+Estaca.jpg)
-![Prototipo ensamblado con nivelación y visor](./assets/Prototipo.jpg)
+![Prototipo ensamblado con nivelación y visor](./assets/Prototipo_con_ventana.jpeg.jpg)
 
 ---
 
