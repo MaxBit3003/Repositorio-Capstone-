@@ -36,7 +36,7 @@ Durante esta semana se concretó la fabricación física, integración electrome
 ---
 
 ### 4. Material gráfico, difusión y Feria Capstone (3 de diciembre)
-* **Entregables de comunicación**: Durante la semana se diseñó y finalizó el **Póster oficial en formato A0** (*HydroTech Maipo*) y la **presentación (PPT) del Pitch**, incorporando diagramas de arquitectura, mapa de peligro de flujos de SERNAGEOMIN (Estero San Alfonso, San José de Maipo) y evidencias reales de laboratorio.
+* **Entregables de comunicación**: Durante la semana se diseñó y finalizó el Póster oficial en formato A0 (*HydroTech Maipo*) y la presentación (PPT) del Pitch, incorporando diagramas de arquitectura, mapa de peligro de flujos de SERNAGEOMIN (Estero San Alfonso, San José de Maipo) y evidencias reales de laboratorio.
 * **Presentación en stand**: El jueves 3 de diciembre se presentó el prototipo operativo en la Feria Capstone Intermedio, acompañado de códigos QR para acceso directo a la plataforma web de monitoreo en vivo y al formulario de evaluación y retroalimentación de jurados y asistentes.
 
 ![Stand de HydroTech Maipo en la Feria Capstone Intermedio 2026](imagenes/S15/Foto_stand.jpeg)
