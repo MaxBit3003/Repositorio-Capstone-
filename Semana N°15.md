@@ -20,7 +20,7 @@ Durante esta semana se concretó la fabricación física, integración electrome
 ### 2. Integración electrónica, calibración y ensamblaje del prototipo
 * **Montaje estructural de la celda de carga (5 kg + HX711)**:
   * Se instaló la celda de carga sobre una base elevada dentro de la carcasa para trabajar en voladizo como **"brazo" de medición** del agua acumulada en el recipiente superior.
-  * Se realizó la **calibración de masa** (tara y factor de escala) para compensar y anular el peso muerto de la plataforma y la botella vacía, alcanzando un **error de pesaje de ~2 %** en pruebas con volúmenes conocidos (50–200 mL).
+  * Se realizó la **calibración de masa** para compensar y anular el peso muerto de la plataforma y la botella vacía, alcanzando un **error de pesaje de ~2 %** en pruebas con volúmenes conocidos (50–200 mL).
 * **Circuito de semáforo local y procesamiento**:
   * Se cablearon los **LEDs verde, amarillo y rojo** con sus respectivas resistencias limitadoras conectadas en los ánodos.
   * Se integró el microcontrolador **ESP32** como unidad central ("cerebro") encargada de leer el conversor **HX711**, procesar los datos de masa e intensidad, controlar el encendido de los LEDs según los umbrales de alerta y transmitir la telemetría en tiempo real hacia el computador y la plataforma web (`hydrotech-monitoreo.netlify.app`).
