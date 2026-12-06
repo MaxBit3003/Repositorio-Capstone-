@@ -25,8 +25,8 @@ Durante esta semana se concretó la fabricación física, integración electrome
   * Se cablearon los **LEDs verde, amarillo y rojo** con sus respectivas resistencias limitadoras conectadas en los ánodos.
   * Se integró el microcontrolador **ESP32** como unidad central ("cerebro") encargada de leer el conversor **HX711**, procesar los datos de masa e intensidad, controlar el encendido de los LEDs según los umbrales de alerta y transmitir la telemetría en tiempo real hacia el computador y la plataforma web (`hydrotech-monitoreo.netlify.app`).
 
-![Cableado interno, celda de carga elevada, resistencias y ESP32](./assets/IMG-20261203-WA0024.jpg)
-![Prototipo conectado con semáforo LED activo y monitoreo](./assets/IMG-20261203-WA0021.jpg)
+![Cableado interno, celda de carga elevada, resistencias y ESP32](imagenes/S15/Ensamble.jpeg)
+![Prototipo conectado con semáforo LED activo y monitoreo](./assets/IMG-20261203-WA0021.jpg) 
 
 ---
 
