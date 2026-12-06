@@ -1,19 +1,18 @@
 ## Bitácora — Semana del 30 de noviembre al 3 de diciembre de 2026
 
 ### Resumen del avance
-Durante esta semana se concretó la fabricación física, integración electromecánica, calibración, validación con usuarios y presentación final del prototipo **HydroTech Maipo** en la **Feria Capstone Intermedio 2026** (jueves 3 de diciembre) en la Universidad Mayor[cite: 26, 34, 35, 36].
-
+Durante esta semana se concretó la fabricación física, integración electromecánica, calibración, validación con usuarios y presentación final del prototipo **HydroTech Maipo** en la **Feria Capstone Intermedio 2026** (jueves 3 de diciembre) en la Universidad Mayor.
 ---
 
 ### 1. Retiro y ajuste mecánico de piezas 3D (Lunes 30 de noviembre)
-* **Retiro de componentes**: Se retiraron las piezas impresas en 3D desde el campus **El Claustro**, verificando que la carcasa principal es completamente impermeable al agua[cite: 31, 38, 39].
+* **Retiro de componentes**: Se retiraron las piezas impresas en 3D desde el campus **El Claustro**, verificando que la carcasa principal es completamente impermeable al agua.
 * **Ajuste y pulido de tolerancias**:
-  * Al detectar interferencias iniciales de encaje, se pulieron manualmente las roscas para lograr el acople fluido entre los **tornillos macho M20** de los esquineros y las **estacas hembra M20**[cite: 38, 39].
-  * Se pulió el orificio central del **embudo invertido / deflector** para permitir el paso libre del vástago (**varilla M8**) y unirlo directamente al plato porta-recipiente donde se apoya la botella colectora, evitando fricciones o cargas parásitas sobre la tapa[cite: 30, 31].
-* **Configuración de apoyo según escenario**: Se definieron las **estacas en cruz** para anclaje en terreno (tierra) y se acoplaron los **platos niveladores planos** (junto con nivel de burbuja) para asegurar estabilidad y horizontalidad sobre mesa durante las pruebas de validación y la feria[cite: 30, 36, 37, 39].
+  * Al detectar interferencias iniciales de encaje, se pulieron manualmente las roscas para lograr el acople fluido entre los **tornillos macho M20** de los esquineros y las **estacas hembra M20**.
+  * Se pulió el orificio central del **embudo invertido / deflector** para permitir el paso libre del vástago (**varilla M8**) y unirlo directamente al plato porta-recipiente donde se apoya la botella colectora, evitando fricciones o cargas parásitas sobre la tapa.
+* **Configuración de apoyo según escenario**: Se definieron las **estacas en cruz** para anclaje en terreno (tierra) y se acoplaron los **platos niveladores planos** (junto con nivel de burbuja) para asegurar estabilidad y horizontalidad sobre mesa durante las pruebas de validación y la feria.
 
-![Ajuste de tornillo M20 y piezas 3D](./assets/Tuerca+Estaca.jpg)
-![Prototipo ensamblado con nivelación y visor](./assets/Prototipo_con_ventana.jpeg.jpg)
+![Ajuste de tornillo M20 y piezas 3D](imagenes/S15/Tuerca+Estaca.jpg)
+![Prototipo ensamblado con visor](imagenes/S15/Prototipo_con_ventana.jpeg)
 
 ---
 
