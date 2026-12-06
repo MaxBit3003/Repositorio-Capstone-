@@ -26,15 +26,12 @@ Durante esta semana se concretó la fabricación física, integración electrome
   * Se integró el microcontrolador **ESP32** como unidad central ("cerebro") encargada de leer el conversor **HX711**, procesar los datos de masa e intensidad, controlar el encendido de los LEDs según los umbrales de alerta y transmitir la telemetría en tiempo real hacia el computador y la plataforma web (`hydrotech-monitoreo.netlify.app`).
 
 ![Cableado interno, celda de carga elevada, resistencias y ESP32](imagenes/S15/Ensamble.jpeg)
-![Prototipo conectado con semáforo LED activo y monitoreo](imagenes/S15/Prototipo.final.jpg) 
-
 ---
 
 ### 3. Validación con usuarios y pruebas funcionales
 * **Prueba de usabilidad e interpretación**: El mismo lunes 30 de noviembre se validó el prototipo funcional junto a **4 participantes de entre 17 y 51 años**, evaluando la comprensión visual del semáforo de estados, el montaje físico y la lectura de datos en la interfaz web en vivo.
 * **Verificación de respuesta**: Se comprobó el cambio de estado correcto del semáforo y la estabilidad mecánica del deflector sin interferir en el pesaje].
-
-![Estructura 3D y colector durante pruebas](./assets/IMG-20261201-WA0022.jpg)
+![Prototipo conectado con semáforo LED activo y monitoreo](imagenes/S15/Prototipo.final.jpg) 
 
 ---
 
@@ -42,4 +39,4 @@ Durante esta semana se concretó la fabricación física, integración electrome
 * **Entregables de comunicación**: Durante la semana se diseñó y finalizó el **Póster oficial en formato A0** (*HydroTech Maipo*) y la **presentación (PPT) del Pitch**, incorporando diagramas de arquitectura, mapa de peligro de flujos de SERNAGEOMIN (Estero San Alfonso, San José de Maipo) y evidencias reales de laboratorio.
 * **Presentación en stand**: El jueves 3 de diciembre se presentó el prototipo operativo en la Feria Capstone Intermedio, acompañado de códigos QR para acceso directo a la plataforma web de monitoreo en vivo y al formulario de evaluación y retroalimentación de jurados y asistentes.
 
-![Stand de HydroTech Maipo en la Feria Capstone Intermedio 2026](./assets/IMG_20261203_142519.jpg)
+![Stand de HydroTech Maipo en la Feria Capstone Intermedio 2026](imagenes/S15/Foto_stand.jpeg)
